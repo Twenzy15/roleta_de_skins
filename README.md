@@ -27,7 +27,7 @@ loot boxes, com legislação, glossário e quiz.
 
 ## Autor
 
-Ian Enison dos Santos Silva — estudante de Análise e Desenvolvimento de Sistemas (UEPB)
+Ian Enilson dos Santos Silva — estudante de Análise e Desenvolvimento de Sistemas (UEPB)
 
 - LinkedIn: https://www.linkedin.com/in/ian-enilson-2a1604384/
 - GitHub: https://github.com/Twenzy15
